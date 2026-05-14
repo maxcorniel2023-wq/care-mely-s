@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crema Facial rosas | Mely's Care</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Georgia, serif;
+  background: linear-gradient(to bottom, #fde2ea, #ffffff);
+  color:#a64d79;
+}
+
+nav{
+  background:#f8c1d1;
+  padding:15px;
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
+  color:white;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.inicio-btn{
+  text-decoration:none;
+  background:white;
+  color:#d98aa7;
+  padding:8px 15px;
+  border-radius:12px;
+  font-size:15px;
+  margin-right:15px;
+  transition:0.3s;
+}
+
+.inicio-btn:hover{
+  background:#ffe6f2;
+}
+
+.volver-inicio{
+  text-decoration:none;
+  background:#d98aa7;
+  color:white;
+  padding:12px 25px;
+  border-radius:20px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.volver-inicio:hover{
+  background:#f7b6cc;
+}
+
+.added-banner{
+  display:none;
+  margin:0 auto 24px;
+  max-width:760px;
+  padding:14px 18px;
+  border-radius:18px;
+  background:rgba(217, 138, 167, 0.14);
+  color:#a64d79;
+  font-weight:700;
+  box-shadow:0 10px 24px rgba(216, 138, 167, 0.12);
+  transition:opacity 0.3s ease;
+}
+
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:15px;
+  color:#d98aa7;
+}
+
+.hero p{
+  font-size:18px;
+  max-width:500px;
+  margin:auto;
+  line-height:1.6;
+}
+
+.producto{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+  gap:40px;
+}
+
+.producto img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.info{
+  max-width:400px;
+}
+
+.info h2{
+  margin-bottom:15px;
+  color:#d98aa7;
+}
+
+.info p{
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:#d98aa7;
+  color:white;
+  font-size:16px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#f7b6cc;
+  transform:scale(1.05);
+}
+
+.beneficios{
+  background:#f8c1d1;
+  padding:40px;
+  text-align:center;
+  color:white;
+}
+
+.beneficios h2{
+  margin-bottom:20px;
+}
+
+.lista{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.item{
+  background:white;
+  color:#a64d79;
+  padding:20px;
+  border-radius:15px;
+  width:200px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#f8c1d1;
+  color:white;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:36px;
+  }
+
+  .producto img{
+    width:100%;
+    max-width:300px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+  Mely's Care
+</nav>
+
+<section class="hero" id="inicio">
+  <h1>Crema Facial rosas</h1>
+  <p>
+   hidratacion profunda, suavidad y una esencia a rosas que te encantara.
+  </p>
+</section>
+
+<section class="producto">
+  <img src="img/crema facial rosas.jpg" alt="Crema Facial rosas">
+
+  <div class="info">
+    <h2>¿Qué es?</h2>
+
+    <p>
+      Nuestra crema facial es un producto natural diseñado para hidratar y suavizar tu piel. Enriquecida con extractos de rosas, esta crema ofrece una experiencia sensorial relajante mientras nutre profundamente tu piel, dejándola suave, fresca y con un aroma encantador.
+    </p>
+
+    <button onclick="agregarCarrito()">
+      Agregar al carrito - RD$250
+    </button>
+  </div>
+</section>
+
+<div style="text-align:center; margin:40px 0;">
+  <a href="inicio.html" class="volver-inicio"> Volver al inicio</a>
+</div>
+
+<section class="beneficios">
+  <h2>Beneficios</h2>
+
+  <div class="lista">
+    <div class="item"> un olor suave a rosas</div>
+    <div class="item"> suavidad en el rostro</div>
+    <div class="item"> deja la piel radiante</div>
+    <div class="item"> 100% natural</div>
+  </div>
+</section>
+
+
+<footer>
+  © 2026 Mely's Care - Todos los derechos reservados
+</footer>
+
+<div id="addedBanner" class="added-banner"></div>
+
+<script>
+const productNombre = "crema facial rosas";
+const productPrecio = 250;
+function agregarCarrito(){
+  agregarAlCarrito(productNombre, productPrecio);
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
+

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>jabon naranja | Mely's Care</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Georgia, serif;
+  background: linear-gradient(to bottom, #fde2ea, #ffffff);
+  color:#a64d79;
+}
+
+
+
+nav{
+  background:#f8c1d1;
+  padding:15px;
+  text-align:center;
+  font-size:22px;
+  font-weight:bold;
+  color:white;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+.inicio-btn{
+  text-decoration:none;
+  background:white;
+  color:#d98aa7;
+  padding:8px 15px;
+  border-radius:12px;
+  font-size:15px;
+  margin-right:15px;
+  transition:0.3s;
+}
+
+.inicio-btn:hover{
+  background:#ffe6f2;
+}
+
+.volver-inicio{
+  text-decoration:none;
+  background:#d98aa7;
+  color:white;
+  padding:12px 25px;
+  border-radius:20px;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.volver-inicio:hover{
+  background:#f7b6cc;
+}
+
+
+
+.added-banner{
+  display:none;
+  margin:20px auto;
+  max-width:760px;
+  padding:14px 18px;
+  border-radius:18px;
+  background:rgba(217, 138, 167, 0.14);
+  color:#a64d79;
+  font-weight:bold;
+  text-align:center;
+  box-shadow:0 10px 24px rgba(216, 138, 167, 0.12);
+}
+
+
+
+.hero{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:15px;
+  color:#d98aa7;
+}
+
+.hero p{
+  font-size:18px;
+  max-width:500px;
+  margin:auto;
+  line-height:1.6;
+}
+
+
+
+.producto{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+  gap:40px;
+}
+
+.producto img{
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.info{
+  max-width:400px;
+}
+
+.info h2{
+  margin-bottom:15px;
+  color:#d98aa7;
+}
+
+.info p{
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:#d98aa7;
+  color:white;
+  font-size:16px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#f7b6cc;
+  transform:scale(1.05);
+}
+
+
+
+.beneficios{
+  background:#f8c1d1;
+  padding:40px;
+  text-align:center;
+  color:white;
+}
+
+.beneficios h2{
+  margin-bottom:20px;
+}
+
+.lista{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+.item{
+  background:white;
+  color:#a64d79;
+  padding:20px;
+  border-radius:15px;
+  width:200px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+  font-weight:bold;
+}
+
+
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#f8c1d1;
+  color:white;
+}
+
+
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:36px;
+  }
+
+  .producto{
+    padding:20px;
+  }
+
+  .producto img{
+    width:100%;
+    max-width:300px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  Mely's Care
+</nav>
+
+<div id="addedBanner" class="added-banner"></div>
+
+<section class="hero" id="inicio">
+
+  <h1>jabon para niñas</h1>
+
+  <p>
+    Hidratación profunda, suavidad y un olor dulce.
+  </p>
+
+</section>
+
+<section class="producto">
+
+  <img src="img/jabon para niñas.jpg"
+       alt="jabon para niñas">
+
+  <div class="info">
+
+    <h2>¿Qué es?</h2>
+
+    <p>
+      nuestro jabon para niñas se especializa en proporcionar hidratación profunda y suavidad a la piel de las niñas, con un olor dulce y natural.
+    </p>
+
+    <button onclick="agregarCarrito()">
+      Agregar al carrito - RD$100
+    </button>
+
+  </div>
+
+</section>
+
+<div style="text-align:center; margin:40px 0;">
+
+  <a href="inicio.html" class="volver-inicio">
+    Volver al inicio
+  </a>
+
+</div>
+
+<section class="beneficios">
+
+  <h2>Beneficios</h2>
+
+  <div class="lista">
+
+    <div class="item">olor fresco y delicado </div>
+
+    <div class="item">suave para la piel de tu bebe</div>
+
+    <div class="item">sin quimicos dañinos</div>
+
+    <div class="item">100% natural</div>
+
+  </div>
+
+</section>
+<footer>
+  © 2026 Mely's Care - Todos los derechos reservados
+</footer>
+
+<script>
+
+const productNombre = "jabon para niñas";
+const productPrecio = 100;
+
+function agregarCarrito(){
+
+  const banner = document.getElementById("addedBanner");
+
+  banner.style.display = "block";
+
+  banner.innerHTML =
+    `${productNombre} fue agregado al carrito 🛒`;
+
+  setTimeout(() => {
+    banner.style.display = "none";
+  }, 3000);
+
+  console.log(productNombre + " agregado al carrito");
+}
+
+</script>
+
+</body>
+</html>

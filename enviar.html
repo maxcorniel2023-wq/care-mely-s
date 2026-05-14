@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mely's Care</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family: Georgia, serif;
+  background: linear-gradient(to bottom, #fde2ea, #ffffff);
+  color:#a64d79;
+  text-align:center;
+}
+
+header{
+  background:#f8c1d1;
+  padding:80px 20px 40px;
+}
+
+nav a{
+  text-decoration:none;
+  background:#d98aa7;
+  color:white;
+  margin:0 10px;
+  padding:10px 20px;
+  border-radius:20px;
+}
+
+section{padding:40px 20px;}
+
+.productos{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.producto{
+  background:white;
+  width:220px;
+  margin:15px;
+  padding:15px;
+  border-radius:20px;
+  border:3px solid #f2a7bd;
+  transition:0.3s;
+}
+
+.producto:hover{transform:scale(1.05);}
+
+.producto img{
+  width:180px;
+  height:180px;
+  border-radius:15px;
+  object-fit:cover;
+}
+
+button{
+  margin-top:10px;
+  background:#d98aa7;
+  color:white;
+  padding:8px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.carrusel{
+  width:100%;
+  height:100vh;  
+  overflow:hidden;
+  background:#fff;
+}
+
+.carrusel-container{
+  display:flex;
+  width:500%;
+  height:100%;
+  transition:transform 3s ease-in-out; 
+}
+
+.carrusel-container img{
+  width:20%;
+  height:100%;
+  object-fit:contain; 
+  background:white;
+}
+
+
+.instagram-bottom{
+  margin-top:15px;
+}
+
+.instagram-bottom a{
+  background:#f7b6cc;
+  color:#a64d79;
+  padding:10px 20px;
+  border-radius:20px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+#carrito{
+  position:fixed;
+  right:0;
+  top:0;
+  width:260px;
+  height:100%;
+  background:white;
+  padding:15px;
+  display:none;
+  overflow:auto;
+}
+
+.carrito-btn{
+  position:fixed;
+  right:20px;
+  top:20px;
+  background:#d98aa7;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:50%;
+}
+
+.ig-float{
+  position:fixed;
+  left:20px;
+  bottom:20px;
+  background:#f587ac;
+  color:white;
+  padding:15px;
+  border-radius:50%;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<button class="carrito-btn" onclick="abrirCarrito()">🛒</button>
+
+<div id="carrito">
+<h2>Carrito</h2>
+<div id="lista"></div>
+<p>Total: RD$ <span id="total">0</span></p>
+<button onclick="comprarWhatsApp()">Comprar</button>
+<button onclick="cerrarCarrito()">Cerrar</button>
+</div>
+
+<header>
+
+<h1>Mely's Care</h1>
+<p>Cremas faciales y corporales con esencia floral</p>
+</header>
+<nav>
+
+<a href="inicio.html">Inicio</a>
+<a href="corporales.html">Corporales</a>
+<a href="cuidado_pelo.html">cuidado del Pelo</a>
+<a href="jabones.html">Jabones</a>
+<a href="contacto.html">Contacto</a>
+
+</header>
+
+<section>
+<div class="instagram-bottom">
+<a href="https://www.instagram.com/eme_fer95" target="_blank">
+ Síguenos en Instagram
+</a>
+</div>
+
+</section>
+
+
+<section>
+<h2>Cremas Faciales</h2>
+<div class="productos">
+<div class="producto"><img src="img/crema facial coco.jpg"><h3>Crema facial de coco</h3><p>RD$150</p><button onclick="agregar('Crema de Coco',150)">Agregar</button></div>
+<div class="producto"><img src="img/crema facial durazno.jpg"><h3>Crema facial de durazno</h3><p>RD$150</p><button onclick="agregar('Crema de Durazno',150)">Agregar</button></div>
+<div class="producto"><img src="img/crema facial manzana.jpg"><h3>Crema facial de manzana</h3><p>RD$150</p><button onclick="agregar('Crema de Manzana',150)">Agregar</button></div>
+<div class="producto"><img src="img/crema facial rosas.jpg"><h3>Crema facial de rosas</h3><p>RD$150</p><button onclick="agregar('Crema de Rosas',150)">Agregar</button></div>
+</div>
+</section>
+
+
+
+
+
+</section>
+
+<section class="audio">
+  <h2>Música relajante</h2>
+
+  <audio controls style="margin-top:15px;">
+    <source src="audio/☕ Hot Chocolate  Cozy Beats to Relax, Study, Work - Ethan B.mp3" type="audio/mpeg">
+    
+  </audio>
+
+</section>
+
+
+<section>
+<h2>Contacto</h2>
+<p>Tel: 849-360-7908</p>
+<p>Email: contacto@melyscare.com</p>
+<p>Instagram: @eme_fer95</p>
+</section>
+
+<footer>
+<p>© Mely's Care</p>
+</footer>
+
+<a href="https://www.instagram.com/eme_fer95" target="_blank" class="ig-float">📸</a>
+
+<script>
+let total=0;
+
+function agregar(n,p){
+let lista=document.getElementById("lista");
+let item=document.createElement("p");
+item.textContent=n+" RD$"+p;
+lista.appendChild(item);
+total+=p;
+document.getElementById("total").textContent=total;
+}
+
+let i=0;
+setInterval(()=>{
+  let carrusel=document.getElementById("carrusel");
+  i=(i+1)%5;
+  carrusel.style.transform=`translateX(-${i*100}%)`;
+},7000); 
+
+function abrirCarrito(){document.getElementById("carrito").style.display="block";}
+function cerrarCarrito(){document.getElementById("carrito").style.display="none";}
+
+function comprarWhatsApp(){
+let mensaje="Hola quiero comprar";
+window.open(`https://wa.me/18493607908?text=${mensaje}`);
+}
+
+
+setInterval(()=>{
+let carrusel=document.getElementById("carrusel");
+i=(i+1)%5;
+carrusel.style.transform=`translateX(-${i*100}%)`;
+},6000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+]<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Mely's Care</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Georgia, serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(to bottom, #fde2ea, #ffffff);
+  color:#a64d79;
+  text-align:center;
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:420px;
+  background:#ffffffcc;
+  backdrop-filter: blur(5px);
+  padding:28px;
+  border-radius:20px;
+  box-shadow:0 0 18px rgba(166,77,121,0.2);
+  border:1px solid #f5c6d6;
+}
+
+h2{
+  margin-bottom:12px;
+  color:#a64d79;
+  font-size:28px;
+}
+
+p{
+  font-size:15px;
+  margin-bottom:20px;
+  line-height:1.5;
+}
+
+input,
+textarea{
+  width:100%;
+  padding:12px 14px;
+  margin:10px 0;
+  border:1px solid #f0b6cc;
+  border-radius:12px;
+  outline:none;
+  color:#5a2f3a;
+  background:#fff;
+}
+
+input:focus,
+textarea:focus{
+  border-color:#a64d79;
+  box-shadow:0 0 0 3px rgba(166,77,121,0.12);
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#a64d79;
+  color:white;
+  border:none;
+  border-radius:12px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:bold;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+button:hover{
+  background:#8d3f66;
+  transform: translateY(-1px);
+}
+
+nav{
+  margin-top:18px;
+}
+
+nav a{
+  display:inline-block;
+  text-decoration:none;
+  background:#d98aa7;
+  color:white;
+  margin:0 6px;
+  padding:10px 18px;
+  border-radius:20px;
+  transition: background 0.2s ease;
+}
+
+nav a:hover{
+  background:#e8a1be;
+}
+
+.footer{
+  text-align:center;
+  margin-top:18px;
+  font-size:13px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Contáctanos 💖</h2>
+  <p>Escríbenos cualquier duda o pedido</p>
+<section>
+  <form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu correo" required>
+    <textarea rows="4" placeholder="Tu mensaje..." required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+  <section>
+<nav>
+<a href="inicio.html">Inicio</a>
+</nav>
+</section>
+
+  <div class="footer">
+    Mely's Care ✨
+  </div>
+</div>
+
+</body>
+</html>
